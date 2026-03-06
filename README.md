@@ -7,7 +7,7 @@ AI-powered code review skill for [Claude Code](https://docs.anthropic.com/en/doc
 ### Quick install via [skills.sh](https://skills.sh)
 
 ```bash
-npx skills add anthropics/code-review-skill
+npx skills add intpp/agent-skills
 ```
 
 ### Option A: For a single project
